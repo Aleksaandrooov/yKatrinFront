@@ -46,7 +46,8 @@ export default defineComponent({
 
       await axios
         .post('https://back.ykatrin.ru/api/admin/categoryAdd', {
-          ...data,
+          name: data.name,
+          description: data.description || '',
         })
         .then(() => {
           context.emit('updateCategory')
