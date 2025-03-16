@@ -22,7 +22,7 @@
       </Swiper>
     </div>
   </div>
-  <div class="p-5">
+  <div class="p-5 pt-2">
     <div class="flex justify-between items-center mb-2">
       <h2 class="sm:text-lg font-medium">{{ item.title }}</h2>
       <span class="text-sm text-gray-400 text-nowrap">{{ item.Calories }}</span>
