@@ -1,7 +1,7 @@
 <template>
   <div
     v-for="(_, i) in 2"
-    class="grid grid-cols-4 max-md:grid-cols-1 max-[1300px]:grid-cols-3 gap-5 max-md:gap-0 border-b-purple-100 border-b last:border-b-0 py-5 max-lg:h-[310px] max-lg:last:h-[307px] h-[390px] last:h-[387px] max-md:last:h-[387px] max-md:h-[390px]"
+    class="grid grid-cols-4 max-md:grid-cols-1 max-[1300px]:grid-cols-3 gap-5 max-md:gap-0 border-b-purple-100 border-b last:border-b-0 py-5"
   >
     <div class="flex flex-col justify-center items-center">
       <Skeleton class="!w-40 !h-16 mb-2 max-lg:!w-32 max-lg:!h-12" />
@@ -11,7 +11,7 @@
       v-for="(_, index) in 3"
       :key="index"
       :class="[
-        '!h-full',
+        '!h-[336px] max-lg:!h-[220px] max-md:!h-[300px] my-4',
         { '-order-1': i % 2 !== 0 },
         { hidden: index === 2 && media },
         { hidden: index === 1 && media2 },

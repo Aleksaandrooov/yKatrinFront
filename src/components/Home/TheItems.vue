@@ -2,7 +2,7 @@
   <div class="py-4 bg-white">
     <div class="flex-1">
       <img
-        class="h-[300px] max-lg:h-[220px] rounded-xl object-cover w-full"
+        class="h-[320px] max-lg:h-[220px] max-md:h-[300px] rounded-xl object-cover w-full"
         :src="`https://back.ykatrin.ru/images/${item.img}`"
       />
     </div>
@@ -16,7 +16,7 @@
       </button>
     </div>
     <Dialog
-      class="!w-[600px] !rounded-3xl mx-2 !border-none"
+      class="sm:!w-[600px] w-full !rounded-3xl !border-none"
       contentClass="!p-0"
       v-model:visible="open"
       @after-hide="close"

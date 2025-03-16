@@ -15,7 +15,7 @@
         <SwiperSlide v-for="(img, i) in item.imgPanorama" :key="i">
           <img
             loading="lazy"
-            class="w-full object-cover h-[340px] max-sm:h-[220px] rounded-3xl pb-3"
+            class="w-full object-cover h-[340px] max-sm:h-[260px] rounded-3xl pb-3"
             :src="`https://back.ykatrin.ru/images/${img}`"
           />
         </SwiperSlide>
