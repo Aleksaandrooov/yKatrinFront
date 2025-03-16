@@ -9,7 +9,7 @@
         { 'absolute blur pointer-events-none opacity-0': i !== select },
       ]"
     >
-      <div class="flex gap-1">
+      <div class="flex gap-1" v-if="item.tags.length > 0">
         <span v-for="(tag, i) in item.tags" :key="i" class="text-accent">#{{ tag }}</span>
       </div>
       <div class="flex flex-col items-center gap-1 max-sm:gap-0 mb-5 max-sm:mb-2">
