@@ -1,30 +1,23 @@
 <template>
-  <nav>
-    <router-link to="/">Home</router-link> |
-    <router-link to="/about">About</router-link>
-  </nav>
-  <router-view/>
+  <div class="flex flex-col min-h-screen font-[Nunito]">
+    <the-header />
+    <the-loader />
+    <div class="flex-1 my-5 flex h-full">
+      <router-view />
+    </div>
+    <the-footer />
+  </div>
 </template>
+<script lang="ts">
+import TheFooter from './components/TheFooter.vue'
+import TheHeader from './components/Header/TheHeader.vue'
+import TheLoader from './components/TheLoader.vue'
 
-<style>
-#app {
-  font-family: Avenir, Helvetica, Arial, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  text-align: center;
-  color: #2c3e50;
+export default {
+  components: {
+    TheHeader,
+    TheFooter,
+    TheLoader,
+  },
 }
-
-nav {
-  padding: 30px;
-}
-
-nav a {
-  font-weight: bold;
-  color: #2c3e50;
-}
-
-nav a.router-link-exact-active {
-  color: #42b983;
-}
-</style>
+</script>

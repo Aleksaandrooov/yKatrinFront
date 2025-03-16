@@ -1,0 +1,10 @@
+@tailwind base;
+
+@tailwind components;
+
+@tailwind utilities;
+
+#app {
+  --accent-foreground: 240 5.9% 65%;
+  --accent: 240 4.8% 95.9%;
+}
