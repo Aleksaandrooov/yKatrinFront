@@ -20,7 +20,7 @@
       </div>
       <img
         class="rounded-2xl my-auto h-[550px] object-cover max-h-[550px] max-lg:h-auto mb-1 mx-auto"
-        :src="`https://back.ykatrin.ru/images/${item.imgPanorama}`"
+        :src="'https://back.ykatrin.ru/images/' + item.imgPanorama"
       />
     </div>
     <SkeletonSwiper v-else />

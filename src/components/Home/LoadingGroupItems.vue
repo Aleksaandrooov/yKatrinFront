@@ -13,8 +13,8 @@
       :class="[
         '!h-[336px] max-lg:!h-[220px] max-md:!h-[300px] my-4',
         { '-order-1': i % 2 !== 0 },
-        { hidden: index === 2 && media },
-        { hidden: index === 1 && media2 },
+        { hidden: index === 2 && media1300 },
+        { hidden: index === 1 && media768 },
       ]"
     />
   </div>
@@ -26,12 +26,12 @@ import { defineComponent } from 'vue'
 
 export default defineComponent({
   setup() {
-    const media = useMediaQuery('(max-width: 1300px)')
-    const media2 = useMediaQuery('(max-width: 768px)')
+    const media1300 = useMediaQuery('(max-width: 1300px)')
+    const media768 = useMediaQuery('(max-width: 768px)')
 
     return {
-      media,
-      media2,
+      media1300,
+      media768,
     }
   },
   components: {

@@ -13,7 +13,9 @@
               color: selectValue.id === -1 ? 'rgb(126 34 206 / var(--tw-text-opacity, 1))' : '',
             }"
           />
-          <router-link to="/"><h1 v-if="!scroll">уКатрин</h1></router-link>
+          <router-link to="/">
+            <h1 v-if="!scroll">уКатрин</h1>
+          </router-link>
         </div>
       </div>
       <HeaderGroupItems @scrollTo="scrollTo" :select="selectValue" :scroll="scroll" v-if="media" />

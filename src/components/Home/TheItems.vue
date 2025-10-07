@@ -3,7 +3,7 @@
     <div class="flex-1">
       <img
         class="h-[320px] max-lg:h-[220px] max-md:h-[300px] rounded-xl object-cover w-full"
-        :src="`https://back.ykatrin.ru/images/${item.img}`"
+        :src="'https://back.ykatrin.ru/images/' + item.img"
       />
     </div>
     <div class="mt-2 flex justify-between w-full px-2 items-center">

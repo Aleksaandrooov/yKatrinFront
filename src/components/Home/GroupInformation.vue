@@ -17,7 +17,7 @@
       class="flex-1 h-[700px] max-md:h-[600px] grid grid-cols-2 max-sm:grid-cols-1 gap-3 relative"
     >
       <li
-        v-for="item in items"
+        v-for="item in informationItems"
         class="flex justify-center flex-col gap-5 p-3 items-center rounded-2xl z-10 bg-gray-100/30 shadow-sm text-center"
       >
         <div
@@ -37,10 +37,11 @@
   </div>
 </template>
 <script lang="ts">
+import { computed, defineComponent, ref, VNodeRef, watch } from 'vue'
+import { informationItems } from '@/Array/InformationArray'
 import { useScrollHook } from '@/use/useScrollHook'
 import { useEventListener } from '@vueuse/core'
-import { CakeSlice, ChefHat, Cookie, Dessert } from 'lucide-vue-next'
-import { computed, defineComponent, ref, VNodeRef, watch } from 'vue'
+import { CakeSlice } from 'lucide-vue-next'
 import { useStore } from 'vuex'
 
 export default defineComponent({
@@ -69,24 +70,7 @@ export default defineComponent({
 
     return {
       itemRef,
-      items: [
-        {
-          svg: Dessert,
-          name: 'Почти все из наших десертов и тортов разработаны и созданны эксклюзивно для нашей кондитерской',
-        },
-        {
-          svg: CakeSlice,
-          name: 'Каждое печенье, торт, эклер или пирожное изготовлены вручную, с особым вниманием к деталям',
-        },
-        {
-          svg: Cookie,
-          name: 'Не просто десерты, а маленькие шедевры, что отражают тонкости вкуса, поражают изысканной текстурой',
-        },
-        {
-          svg: ChefHat,
-          name: 'Всегда с улыбкой и готовностью помочь, наша команда предложит вам лучший выбор и оперативно оформит ваш заказ',
-        },
-      ],
+      informationItems,
     }
   },
   components: {
